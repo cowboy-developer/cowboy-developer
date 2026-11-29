@@ -1,8 +1,6 @@
 <h1>¡Hola, qué tal! Kevin aquí. 😉</h1>
 <h3>Desarrollador java junior Full-Stack formado en México con pasión por el código y aprendizaje.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=cowboy-developer&label=Profile%20views&color=0e75b6&style=flat" alt="cowboy-developer" /> </p>
-
 - 🔭 Actualmente estoy trabajando en [Autoflow](https://github.com/erickainfante16/Konectagenda)
 
 - 🌱 Actualmente estoy aprendiendo **Spring, Spring boot, bash**
