@@ -4,9 +4,9 @@
 
 <h3>Desarrollador java junior Full-Stack formado en México con pasión por el código y el aprendizaje.</h3>
 
-- 🔭 Actualmente estoy trabajando en [Autoflow]
+- 🔭 Actualmente estoy trabajando en un e-commerce llamado Autoflow
 
-- 🌱 Actualmente estoy aprendiendo **Spring, Spring boot, bash**
+- 🌱 Actualmente estoy aprendiendo **MySql y Spring**
 
 - 👨‍💻 Mi experiencia y trabajos están disponibles en [https://cowboy-developer.github.io](https://cowboy-developer.github.io)
 
