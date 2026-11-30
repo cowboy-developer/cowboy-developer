@@ -12,7 +12,7 @@
 
 - 📫 Contactame **https://www.linkedin.com/in/kevinaldaba/**
 
-- ⚡ Dato curioso: **amo las enchiladas verdes que prepara mi amá.🌮**
+- ⚡ Dato curioso: **amo las enchiladas verdes que prepara mi mamá,🌮 tanto como resolver problemas de programación competitiva en plataformas como Codeorces**
 
 <img width="1536" height="1024" alt="Late-Night Competitive Coding Challenge" src="https://github.com/user-attachments/assets/9d56bd2e-1d64-4931-962c-23a474ccf467" />
 
