@@ -1,6 +1,6 @@
 <img width="3780" height="936" alt="Banner profesional (2)" src="https://github.com/user-attachments/assets/9d2f1fc1-daa9-47bf-99a0-7c06594081e5" />
 
-<h1>¡Hola, qué tal! Kevin aquí. 😉</h1>
+<h1>¡Qué tal! Kevin (huerco) aquí. 😉</h1>
 
 <h3>Desarrollador java junior Full-Stack formado en México con pasión por el código y el aprendizaje.</h3>
 
