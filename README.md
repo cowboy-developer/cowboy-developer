@@ -12,7 +12,7 @@
 
 - 📫 Contactame **https://www.linkedin.com/in/kevinaldaba/**
 
-- ⚡ Dato curioso: **amo las enchiladas verdes que prepara mi mamá,🌮 tanto como resolver problemas de programación competitiva en plataformas como Codeorces**
+- ⚡ Dato curioso: **amo las enchiladas verdes que prepara mi mamá,🌮 tanto como resolver problemas de programación competitiva en plataformas como Codeforces**
 
 <img width="1536" height="1024" alt="Late-Night Competitive Coding Challenge" src="https://github.com/user-attachments/assets/9d56bd2e-1d64-4931-962c-23a474ccf467" />
 
@@ -27,4 +27,4 @@
 <a href="https://codeforces.com/profile/cowboy_developer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="cowboy_developer" height="30" width="40" /></a>
 </p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=cowboy-developer&show_icons=true&locale=en&layout=compact" alt="cowboy-developer" /></p>
+[![Codeforces](https://img.shields.io/badge/Codeforces-cowboy__developer-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/cowboy_developer)
